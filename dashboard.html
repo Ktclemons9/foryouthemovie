@@ -87,7 +87,7 @@
   var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
   var set = function (k, v) { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} };
   var fmt = function (n) { return Number(n || 0).toLocaleString(); };
-  var NAMES = { easelhours: '@easelhours', gorillabob: '@gorillabob', sundaysongbird: '@sundaysongbird', dragonprincess: '@dragonprincess' };
+  var NAMES = { easelhours: '@easelhours', gorillabob: '@gorillabob', sundaysongbird: '@sundaysongbird', dragonprincess: '@dragonprincess', reelwithrusty: '@reelwithrusty' };
 
   function load(key) {
     $('err').textContent = '';
